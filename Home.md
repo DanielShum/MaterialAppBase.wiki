@@ -1,7 +1,7 @@
-Welcome to the MaterialAppBase wiki!
+MaterialAppBase Wiki
 ==========================================
 
-# Material App base Widget usage
+**Material App base Widget usage**
 * [MaterialEditText] ()
 
 
