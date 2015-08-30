@@ -2,6 +2,6 @@ MaterialAppBase Wiki
 ==========================================
 
 **Material App base Widget usage**
-* [MaterialEditText] ()
+* [MaterialEditText] (https://github.com/DanielShum/MaterialAppBase/wiki/MaterialEditText)
 
 
